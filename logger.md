@@ -1,6 +1,6 @@
-HTTP requests are logged under "log" directory with respect to date.
+HTTP requests are logged under _log_ directory with respect to date.
 
-Important stuff are logged to both MongoDB and winston.log under root directory.
+Important/Interesting stuff are logged into both MongoDB under _log_ collection and _winston.log_ under root directory.
 
 To use winston logger:
 * logger.log('info', 'stuff you want to log');
