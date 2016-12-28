@@ -20,7 +20,7 @@ Order: time
 
 ## user
 
-* GET /user/:userid   //show unanonymous postings of a user
+* GET /user/:userid   //show non-anonymous postings and info of a user
 
 ## reply
 
