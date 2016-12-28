@@ -32,6 +32,7 @@ Order: time
 * id
 * created
 * content
+* isAnonymous
 * like
 * replies
 
@@ -41,7 +42,7 @@ Order: time
 * user
 * target(null)
 * content
+* isAnonymous
 * created
-
 
 
