@@ -30,6 +30,7 @@ Order: time
 ## posting
 
 * id
+* user
 * created
 * content
 * Anonymous name of user (if anonymous)
@@ -44,4 +45,3 @@ Order: time
 * content
 * Anonymous name of user (if anonymous)
 * created
-
