@@ -1,16 +1,16 @@
 Welcome to the cssams-backend wiki!
 
-The Wall
+# The Wall
 
-api
+# api
 
-feed
+## feed
 
 GET /feed
 Limit: 1-20 20-40
 Order: time
 
-posting
+## posting
 
 GET /posting   //_self_ postings
 GET /posting/:id   //one
@@ -18,16 +18,16 @@ DELETE/PUT /posting/:id  //check credential
 
 POST /posting/like/:id
 
-user
+## user
 
 GET /user/:userid   //show unanonymous postings of a user
 
-reply
+## reply
 
 POST /posting/reply/:id     //target in body , if null, target is poster
 DELETE /posting/reply/:id/:rid
 
-posting
+## posting
 
 * id
 * created
@@ -35,14 +35,13 @@ posting
 * like
 * replies
 
-reply
+## reply
 
 * id
 * user
 * target(null)
 * content
 * created
-
 
 
 
