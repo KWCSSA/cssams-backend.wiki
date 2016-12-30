@@ -43,7 +43,6 @@ Order: time
 
 * id
 * user
-* target(can be null)
 * content
 * Anonymous name of user (if anonymous)
 * created
