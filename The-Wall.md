@@ -15,7 +15,7 @@ Order: time
 * GET /posting   //_self_ postings
 * POST /posting   //user post posting
 * GET /posting/:id   //one
-* DELETE/PUT /posting/:id  //check credential
+* DELETE/PUT /posting/:id
 
 * POST /posting/like/:id
 * DELETE /posting/like/:id
