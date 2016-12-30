@@ -13,6 +13,7 @@ Order: time
 ## posting
 
 * GET /posting   //_self_ postings
+* POST /posting   //user post posting
 * GET /posting/:id   //one
 * DELETE/PUT /posting/:id  //check credential
 
