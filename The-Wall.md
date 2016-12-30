@@ -18,6 +18,7 @@ Order: time
 * DELETE/PUT /posting/:id  //check credential
 
 * POST /posting/like/:id
+* DELETE /posting/like/:id
 
 ## user
 
