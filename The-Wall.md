@@ -14,7 +14,7 @@ Order: time
 
 * GET /posting   //_self_ postings
 * POST /posting   //user post posting
-* GET /posting/:id   //one
+* GET /posting/:id
 * DELETE/PUT /posting/:id
 
 * POST /posting/like/:id
