@@ -11,7 +11,7 @@ setInterval(()= > {
   //something
 }, 3600000);
 ``
-* Score based query: 
+* Score based query, with options: offset and limit
 
 * For loop: Anonymous
 
