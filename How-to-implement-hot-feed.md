@@ -7,10 +7,11 @@ Time Base Score: 168 :  -1/hr
 Like score: 30
 Comment score: 50
 
-      -	setInterval(()= > {
-		//something
+``
+setInterval(()= > {
+  //something
 }, 3600000);
-
+``
 Score based query: 
 ->
 
