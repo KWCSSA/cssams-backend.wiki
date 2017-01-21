@@ -1,1 +1,19 @@
-https://docs.google.com/document/d/1FJZWCH9Wa-GCWPDFsCQ-PBxbdtaqF2ZkKBX0ihbGrWU/edit
+GET /feed/latest: 
+
+
+GET /feed/top:
+
+Time Base Score: 168 :  -1/hr
+Like score: 30
+Comment score: 50
+
+      -	setInterval(()= > {
+		//something
+}, 3600000);
+
+Score based query: 
+->
+
+For loop: Anonymous
+
+Return
