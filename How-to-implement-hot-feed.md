@@ -1,20 +1,18 @@
 GET /feed/latest: 
 
-
 GET /feed/top:
 
-Time Base Score: 168 :  -1/hr
-Like score: 30
-Comment score: 50
+* Time Base Score: 168 :  -1/hr
+* Like score: 30
+* Comment score: 50
 
 ``
 setInterval(()= > {
   //something
 }, 3600000);
 ``
-Score based query: 
-->
+* Score based query: 
 
-For loop: Anonymous
+* For loop: Anonymous
 
-Return
+* Return
